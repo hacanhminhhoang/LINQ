@@ -1,0 +1,14 @@
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\bin\Debug\net10.0\Bai17.exe
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\bin\Debug\net10.0\Bai17.deps.json
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\bin\Debug\net10.0\Bai17.runtimeconfig.json
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\bin\Debug\net10.0\Bai17.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\bin\Debug\net10.0\Bai17.pdb
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\obj\Debug\net10.0\Bai17.GeneratedMSBuildEditorConfig.editorconfig
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\obj\Debug\net10.0\Bai17.AssemblyInfoInputs.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\obj\Debug\net10.0\Bai17.AssemblyInfo.cs
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\obj\Debug\net10.0\Bai17.csproj.CoreCompileInputs.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\obj\Debug\net10.0\Bai17.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\obj\Debug\net10.0\refint\Bai17.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\obj\Debug\net10.0\Bai17.pdb
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\obj\Debug\net10.0\Bai17.genruntimeconfig.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai17\Bai17\obj\Debug\net10.0\ref\Bai17.dll
