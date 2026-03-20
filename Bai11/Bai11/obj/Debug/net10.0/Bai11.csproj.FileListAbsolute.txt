@@ -1,0 +1,14 @@
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\bin\Debug\net10.0\Bai11.exe
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\bin\Debug\net10.0\Bai11.deps.json
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\bin\Debug\net10.0\Bai11.runtimeconfig.json
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\bin\Debug\net10.0\Bai11.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\bin\Debug\net10.0\Bai11.pdb
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\obj\Debug\net10.0\Bai11.GeneratedMSBuildEditorConfig.editorconfig
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\obj\Debug\net10.0\Bai11.AssemblyInfoInputs.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\obj\Debug\net10.0\Bai11.AssemblyInfo.cs
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\obj\Debug\net10.0\Bai11.csproj.CoreCompileInputs.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\obj\Debug\net10.0\Bai11.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\obj\Debug\net10.0\refint\Bai11.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\obj\Debug\net10.0\Bai11.pdb
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\obj\Debug\net10.0\Bai11.genruntimeconfig.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai11\Bai11\obj\Debug\net10.0\ref\Bai11.dll
