@@ -1,0 +1,14 @@
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\bin\Debug\net10.0\Bai4.exe
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\bin\Debug\net10.0\Bai4.deps.json
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\bin\Debug\net10.0\Bai4.runtimeconfig.json
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\bin\Debug\net10.0\Bai4.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\bin\Debug\net10.0\Bai4.pdb
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\obj\Debug\net10.0\Bai4.GeneratedMSBuildEditorConfig.editorconfig
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\obj\Debug\net10.0\Bai4.AssemblyInfoInputs.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\obj\Debug\net10.0\Bai4.AssemblyInfo.cs
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\obj\Debug\net10.0\Bai4.csproj.CoreCompileInputs.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\obj\Debug\net10.0\Bai4.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\obj\Debug\net10.0\refint\Bai4.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\obj\Debug\net10.0\Bai4.pdb
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\obj\Debug\net10.0\Bai4.genruntimeconfig.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai4\Bai4\obj\Debug\net10.0\ref\Bai4.dll
