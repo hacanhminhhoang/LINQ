@@ -1,0 +1,14 @@
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\bin\Debug\net10.0\Bai19.exe
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\bin\Debug\net10.0\Bai19.deps.json
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\bin\Debug\net10.0\Bai19.runtimeconfig.json
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\bin\Debug\net10.0\Bai19.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\bin\Debug\net10.0\Bai19.pdb
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\obj\Debug\net10.0\Bai19.GeneratedMSBuildEditorConfig.editorconfig
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\obj\Debug\net10.0\Bai19.AssemblyInfoInputs.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\obj\Debug\net10.0\Bai19.AssemblyInfo.cs
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\obj\Debug\net10.0\Bai19.csproj.CoreCompileInputs.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\obj\Debug\net10.0\Bai19.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\obj\Debug\net10.0\refint\Bai19.dll
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\obj\Debug\net10.0\Bai19.pdb
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\obj\Debug\net10.0\Bai19.genruntimeconfig.cache
+D:\HocKi225\LapTrinhC#\LINQ\Bai19\Bai19\obj\Debug\net10.0\ref\Bai19.dll
