@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HocKi225\\LapTrinhC#\\LINQ\\Bai15\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49DF93A0-6B92-4E1D-8947-B531C7BA6F94}|Bai15\\Bai15.csproj|d:\\hocki225\\laptrinhc#\\linq\\bai15\\bai15\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49DF93A0-6B92-4E1D-8947-B531C7BA6F94}|Bai15\\Bai15.csproj|solutionrelative:bai15\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\HocKi225\\LapTrinhC#\\LINQ\\Bai15\\Bai15\\Program.cs",
+              "RelativeDocumentMoniker": "Bai15\\Program.cs",
+              "ToolTip": "D:\\HocKi225\\LapTrinhC#\\LINQ\\Bai15\\Bai15\\Program.cs",
+              "RelativeToolTip": "Bai15\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T05:13:11.269Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
